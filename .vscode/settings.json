@@ -1,0 +1,11 @@
+{
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "java.debug.settings.stepping.skipClasses": [
+        "$JDK", "$Libraries", "java.lang.ClassLoader"
+    ],
+    "java.debug.settings.exceptionBreakpoint.skipClasses": [
+        "$JDK", "$Libraries", "java.lang.ClassLoader"
+    ],
+    "chat.disableAIFeatures": true,
+    "java.compile.nullAnalysis.mode": "disabled"
+}

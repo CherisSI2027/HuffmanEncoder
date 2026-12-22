@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "cs301-2026f"
+assignment: "huffman"
+owner:
+  username: "CherisSI2027"
+  id: 254466939
+  accepted_at: "2026-10-22T19:05:11Z"
+source:
+  owner: "Meredith-College-CS"
+  owner_id: 106770607
+  repo: "cs301-huffman-assignment"
+  branch: "main"
